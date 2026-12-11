@@ -5,8 +5,8 @@ Script em Python que apaga ambientes virtuais Python, `node_modules` e pastas de
 ## Uso
 
 ```
-python limpar_pasta.py CAMINHO            # simulação: só lista o que seria apagado
-python limpar_pasta.py CAMINHO --apagar   # apaga após confirmar com "SIM"
+python limpa_pastas.py CAMINHO            # simulação: só lista o que seria apagado
+python limpa_pastas.py CAMINHO --apagar   # apaga após confirmar com "SIM"
 ```
 
 ## Pastas protegidas
